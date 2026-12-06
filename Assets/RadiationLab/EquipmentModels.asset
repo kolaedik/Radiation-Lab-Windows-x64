@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb908ac39274f614fab4280086ae8d1a, type: 3}
+  m_Name: EquipmentModels
+  m_EditorClassIdentifier: 
+  emitter: {fileID: 2884510960296032272, guid: 960659a87898f5d4faf566b22d2ca7e9, type: 3}
+  shield: {fileID: 0}
+  absorber: {fileID: 0}
+  mirror: {fileID: 4898624176938957808, guid: fd397d26e6438c64fa6d6dd05b2881d1, type: 3}
+  moderator: {fileID: 0}
+  magnet: {fileID: 3954592724941829551, guid: 868241a304e61ce41b9fbb8738acc398, type: 3}
+  dosimeter: {fileID: 0}
+  graphite: {fileID: 0}
